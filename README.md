@@ -1,19 +1,31 @@
-First-Page-Adega-ardan
+# First-Page-Adega-ardan 
 
-Descripción
+## Descripción
 
-Este es mi primer proyecto de desarrollo web realizado exclusivamente con html y css, en el cual he usado de referencia la pagina web de Adega Ardan.
-Ha sido un proyecto muy interesante a la par que entretenido y me siento orgulloso del trabajo que he echo.
-La pagina esta compuesta por un header bonito y elegante en el cual se ve de fondo la maravillosa ribeira sacra uno de los muchos sitios inpresionantes
-que tiene Galicia, incluye un main con una breve descripción de lo que se dedica la bodega, también incluye una galería de imágenes para apreciar las increíbles 
-viñas y paisajes, concluyendo con una breve descripción de uno de los vinos mas populares el "Praia do santo" inspirado en una de las playas mas emblemáticas de Marín que es el pueblo de origen
-y por ultimo pero no menos importante el footer o pie de pagina con una breve descricipon.
+Este es mi primer proyecto de desarrollo web, realizado utilizando HTML, CSS y JavaScript, tomando como referencia la página web de Adega Ardán.
 
-Agradecimientos
+Ha sido un proyecto muy interesante y entretenido, y me siento orgulloso del trabajo que he realizado.
 
-Queria agredecer en primer lugar a mi pareja por su gran apoyo y a su familia por dejar que me puede inspirar en su pagina web,
-muchas gracias a mi profesor Tiburcio por explicar de manera tan buena y por ser tan buen profesor
+La página está compuesta por un **header** bonito y elegante, en el que se puede apreciar de fondo la maravillosa Ribeira Sacra, uno de los muchos lugares impresionantes que tiene Galicia.
 
-Autor
+También incluye un **main** con una breve descripción de la actividad de la bodega, una galería de imágenes para apreciar sus increíbles viñas y paisajes, y una sección dedicada a uno de sus vinos más populares: *Praia do Santo*.
 
-Izan Alksandar Sosa Rodriguez.
+Este vino está inspirado en una de las playas más emblemáticas de Marín, localidad de origen de la bodega.
+
+Por último, cuenta con un **footer** o pie de página que incluye una breve descripción e información de contacto.
+
+Además, el proyecto incorpora un pequeño sistema CRUD para la gestión de vinos, que permite añadir, visualizar, editar y eliminar productos.
+
+## Agradecimientos
+
+Quiero agradecer, en primer lugar, a mi pareja por su gran apoyo y a su familia por permitirme inspirarme en su página web.
+
+También quiero dar las gracias a mi profesor Tiburcio por sus explicaciones, por su dedicación y por ser un gran profesor.
+
+¡Muchas gracias a todos!
+
+## Autor
+
+**Izan Alksandar Sosa Rodriguez**
+
+Proyecto realizado como parte de mi formación en Desarrollo de Aplicaciones Multiplataforma (DAM).
