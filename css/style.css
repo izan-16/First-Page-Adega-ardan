@@ -265,6 +265,69 @@ span {
     }
 }
 
+
+/* JAVASCRIPT */
+
+
+
+.wine-management {
+    background-color: #f5f2e9;
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+.wine-management h2,
+.wine-management h3 {
+    color: #d9b84f;
+    margin-bottom: 20px;
+}
+
+.wine-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.wine-form input {
+    padding: 12px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.wine-management button {
+    background-color: #d9b84f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.wine-management button:hover {
+    background-color: #b99a35;
+}
+
+#wineList li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    list-style: none;
+    border-left: 4px solid #d9b84f;
+    border-radius: 5px;
+}
+
+#wineList button {
+    margin-left: 10px;
+}
+
+
+
+/* JAVASCRIPT */
+
+
 /*footer*/
 
 
